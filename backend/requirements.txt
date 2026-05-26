@@ -1,0 +1,31 @@
+# =============================================================================
+# Aprendizaje Gamificado - Dependencias Python
+# =============================================================================
+
+# Framework web
+fastapi
+uvicorn[standard]
+
+# ORM y base de datos
+sqlalchemy
+alembic
+psycopg2-binary
+
+# Validacion y configuracion
+pydantic
+pydantic-settings
+
+# Autenticacion
+python-jose[cryptography]
+bcrypt
+
+# Gemini API
+google-genai
+
+# Manejo de formularios (multipart)
+python-multipart
+
+# Testing
+pytest
+pytest-asyncio
+email-validator

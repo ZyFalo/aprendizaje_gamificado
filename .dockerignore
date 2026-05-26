@@ -1,0 +1,30 @@
+# Secretos y entorno local
+.env
+.env.*
+!.env.example
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Tests (no se ejecutan en produccion)
+backend/tests/
+
+# Artefactos de desarrollo
+.playwright-cli/
+.playwright/
+docs/
+*.md
+!frontend/**/*.md
+
+# Control de versiones y SO
+.git/
+.gitignore
+.DS_Store
+
+# Compose local (no aplica en Railway)
+docker-compose.yml
